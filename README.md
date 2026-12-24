@@ -1,45 +1,24 @@
-<div align="center">
+# Cyril Fernando
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=30&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=850&lines=CYRIL+FERNANDO+%2F%2F+DATA+%26+BI;TURNING+OPERATIONAL+DATA+INTO+DECISIONS" alt="Cyril Fernando — Data and BI. Turning operational data into decisions." />
+**Pricing and BI Specialist who builds data pipelines.** Electrical engineering graduate.
 
-<a href="https://crylz-z.github.io/"><img src="https://img.shields.io/badge/Portfolio-0ea5e9?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
-<a href="https://linkedin.com/in/cyfernando"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:cyriljamesbfernando0208@gmail.com"><img src="https://img.shields.io/badge/Email-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+[Portfolio](https://cyfernando.vercel.app) · [LinkedIn](https://www.linkedin.com/in/cyfernando/) · [Email](mailto:cyriljamesbfernando0208@gmail.com)
 
-</div>
+## How I work
+Harness engineering, not vibe coding. I set the rules the AI codes by: questions first, tests before code, my review before anything ships.
 
-<h1 align="center">Data systems for pricing and reporting.</h1>
+`questions → spec → tickets → failing test → code → my review → pull request`
 
-<p align="center">Python · SQL · BI · Pricing research</p>
+## What I have built
+- **[PH Food Prices](https://github.com/crylz-z/Agri-Price-Intelligence-Platform)**: a daily ELT pipeline that models 30 Philippine Statistics Authority tables into 6 Parquet marts for a [public dashboard](https://ph-food-prices.streamlit.app), at $0 a month. All 72 tests must pass in a scratch database before any table goes live.
+- **[Indeed Date Scout](https://addons.mozilla.org/en-US/firefox/addon/indeed-date-scout/)**: a Firefox add-on that shows when an Indeed job was really posted.
 
-I build the data behind pricing and reporting for a pawnshop. The goal is simple: get from raw records to a number people can confidently act on.
+## At work
+- Rewrote slow MySQL loan-report queries on 300K+ rows, cutting one from about 5 s to under 0.5 s with identical output.
+- Rebuilt the daily compliance report so each run starts from the last successful one and catches up missed days on its own.
+- Built Python data pipelines that cut the pricing report from 30 to 10 minutes.
 
-> **60-second timeout → under 1 second** across **100,000+ records**
-
-> **1,878 catalog models** organized for repeatable market-price research
-
-<table>
-  <tr><td width="33%" valign="top"><h3>01 / reporting</h3><strong>Turned a failing report into a working tool.</strong><br><br>A MySQL query that timed out at 60 seconds now runs in under one second across 100,000+ historical records.</td><td width="33%" valign="top"><h3>02 / data products</h3><strong>Built a daily reporting workflow.</strong><br><br>Python and SQL move approved metrics from production data into Google Sheets and Looker Studio, with checks before each update.</td><td width="33%" valign="top"><h3>03 / pricing research</h3><strong>Made market research reusable.</strong><br><br>Collected and cleaned catalog data for 1,878 guitar models across 15 brands and 4 local retailers to support pricing decisions.</td></tr>
-</table>
-
-## The approach
-
-```text
-question → source data → checked result → decision
-```
-
-Every metric needs a traceable source, a clear meaning, and a reason for existing.
-
-## Stack
-
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/SQL-111827?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
-<img src="https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=111827" alt="DuckDB" />
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=111827" alt="Power BI" />
-<img src="https://img.shields.io/badge/Looker_Studio-4285F4?style=flat-square&logo=googleanalytics&logoColor=white" alt="Looker Studio" />
-<img src="https://img.shields.io/badge/AWS_S3-232F3E?style=flat-square&logo=amazon-aws&logoColor=white" alt="AWS S3" />
-</p>
-
-<div align="center"><sub>Bulacan, Philippines · Open to data engineering and analytics opportunities</sub></div>
+## Tools
+**AI-assisted:** Claude Code, OpenAI Codex, Gemini
+**Data:** MySQL, Python, dbt, DuckDB, Parquet, Power BI, Looker Studio
+**Automation:** GitHub Actions, Git, Cloudflare R2
